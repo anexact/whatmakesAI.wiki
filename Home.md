@@ -21,19 +21,19 @@ Thomas Pynchon, _Gravity's Rainbow_ (1973)
 **13.02.18**  
 
 10h00-11h30  
-_ _1.1 00000, or the Philosophy of Non-origins__  
+_1.1  00000, or the Philosophy of Non-origins_  
 
 11h45-13h15  
-_ 1.2 Other Questions Concerning Technology  
+_1.2  Other Questions Concerning Technology_  
 
 14h30-16h00  
-_ 1.3
+1.3
 
 16h15-17h45  
-_ 1.4
+1.4
 
 18h00-19h30
-_1.5_ 
+1.5
 
 
 14.02.18
