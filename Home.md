@@ -22,6 +22,8 @@ Thomas Pynchon, _Gravity's Rainbow_ (1973)
 
 10h00-11h30  
 _1.1  War Without End_  
+/ Thomas Pynchon, _Gravity's Rainbow_ (pp. X-Y)
+/ Paul Angus, _Facing the Anthropocene_ (pp. X-Y)
 
 11h45-13h15  
 _1.2  Other Questions Concerning Technology_  
