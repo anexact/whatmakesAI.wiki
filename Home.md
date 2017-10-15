@@ -27,21 +27,35 @@ _1.1  00000, or the Philosophy of Non-origins_
 _1.2  Other Questions Concerning Technology_  
 
 14h30-16h00  
-_1.3_
+_1.3  TBC_
 
 16h15-17h45  
-_1.4_  
+_1.4  TBC_  
 
 18h00-19h30  
-_1.5_  
+_1.5 TBC_  
+
 
 **14.02.18**  
+
+10h00-11h30  
+_2.1  TBC_  
+
+11h45-13h15  
+_2.2  TBC_  
+
+14h30-16h00  
+_2.3  TBC_
+
+16h15-17h45  
+_2.4  TBC_  
+
+18h00-19h30  
+_2.5 TBC_
 
 **15.02.18**  
 
 **16.02.18**  
-
-4.5 18h00 - 20h00 / Final workshop discussion
 
 **17.02.18**  
 
