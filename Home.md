@@ -33,7 +33,7 @@ _1.2  Other Questions Concerning Technology_
 / Martin Heidegger, "The Question Concerning Technology" 
 
 14h30 - 16h00  
-_1.3  Technospheres_   
+_1.3  Ecologization of the Technosphere_   
   
 / Eric Horl, "Introduction," _General Ecology_ (pp.x-y)
 
@@ -66,7 +66,7 @@ _2.5 TBC_
 **15.02.18**  
 
 10h00 - 11h30  
-_3.1  TBC_  
+_3.1  Cognitive Science Fiction_  
 
 11h45-13h15  
 _3.2  TBC_  
