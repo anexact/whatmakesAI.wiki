@@ -27,26 +27,22 @@ _1.1  00000, or the Philosophy of Non-origins_
 _1.2  Other Questions Concerning Technology_  
 
 14h30-16h00  
-1.3
+_1.3_
 
 16h15-17h45  
-1.4
+_1.4_  
 
-18h00-19h30
-1.5
+18h00-19h30  
+_1.5_  
 
+**14.02.18**  
 
-14.02.18
-10h00
+**15.02.18**  
 
-18h00-20h00
+**16.02.18**  
 
-15.02.18
+4.5 18h00 - 20h00 / Final workshop discussion
 
-16.02.18
+**17.02.18**  
 
-10h00
-16h00 - 18h00 / Final workshop discussion
-
-17.02.18
-10h00 - 18h00 / Visit to Maslenitsa Festival, Nikola Lenivets
+10h00  Visit to Maslenitsa Festival, Nikola Lenivets
