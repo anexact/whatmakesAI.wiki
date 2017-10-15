@@ -21,13 +21,13 @@ Thomas Pynchon, _Gravity's Rainbow_ (1973)
 **13.02.18**  
 
 10h00-11h30  
-_1.1  00000, or the Philosophy of Non-origins_  
+_1.1  War Without End_  
 
 11h45-13h15  
 _1.2  Other Questions Concerning Technology_  
 
 14h30-16h00  
-_1.3  TBC_
+_1.3  Technospheres_
 
 16h15-17h45  
 _1.4  TBC_  
@@ -55,7 +55,38 @@ _2.5 TBC_
 
 **15.02.18**  
 
+10h00-11h30  
+_3.1  TBC_  
+
+11h45-13h15  
+_3.2  TBC_  
+
+14h30-16h00  
+_3.3  TBC_
+
+16h15-17h45  
+_3.4  TBC_  
+
+18h00-19h30  
+_3.5 TBC_
+  
+
 **16.02.18**  
+
+10h00-11h30  
+_4.1  TBC_  
+
+11h45-13h15  
+_4.2  TBC_  
+
+14h30-16h00  
+_4.3  TBC_
+
+16h15-17h45  
+_4.4  TBC_  
+
+18h00 - 20h00  
+_4.5 Final Workshop Discussion_  
 
 **17.02.18**  
 
