@@ -36,7 +36,7 @@ _1.2  Other Questions Concerning Technology_
 14h30 - 16h00  
 _1.3  Technospheres_   
   
-/Eric Horl, "Introduction," _General Ecology_ (pp.x-y)
+/ Eric Horl, "Introduction," _General Ecology_ (pp.x-y)
 
 16h15 - 17h45  
 _1.4  TBC_  
@@ -48,7 +48,9 @@ _1.5 TBC_
 **14.02.18**  
 
 10h00 - 11h30  
-_2.1  TBC_  
+_2.1  Cephalization_  
+  
+/ Sanford Kwinter, "Neuroecology: Notes Toward a Synthesis," _The Psychopathologies of Cognitive Capitalism_, ed. Warren Neidich (Berlin: Archive Books, 2013), 313-334.  
 
 11h45 - 13h15  
 _2.2  TBC_  
