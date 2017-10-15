@@ -8,10 +8,15 @@ Moscow, Russia
 
 ## Description
 
-Readings
-Thomas Pynchon, _Gravity's Rainbow_ (1973)
-Benjamin H. Bratton, _The Stack_ (2016)
+TBD
+
+## Readings  
+Thomas Pynchon, _Gravity's Rainbow_ (1973)  
+Benjamin H. Bratton, _The Stack_ (2016)  
 Gilles Deleuze & Felix Guattari, A Thousand Plateaus (1980)
+Eric Horl, General Ecology (2017)  
+
+## Schedule
 
 **13.02.18**
 10h00-11h30
