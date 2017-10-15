@@ -97,4 +97,5 @@ _4.5 Final Workshop Discussion_
 
 **17.02.18**  
 
-10h00  Visit to Maslenitsa Festival, Nikola Lenivets
+10h00   
+Visit to Maslenitsa Festival, Nikola Lenivets
