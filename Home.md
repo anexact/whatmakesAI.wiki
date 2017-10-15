@@ -1,0 +1,49 @@
+# What Makes Intelligence Artificial? 
+Thinking with the Technosphere 
+(from the Zone to the Stack)
+a workshop with Paul Feigelfeld   & Etienne Turpin 
+Strekla Institute for Media, Architecture, and Design
+Moscow, Russia
+13-16 February 2017
+
+## Description
+
+Readings
+Thomas Pynchon, _Gravity's Rainbow_ (1973)
+Benjamin H. Bratton, _The Stack_ (2016)
+Gilles Deleuze & Felix Guattari, A Thousand Plateaus (1980)
+
+**13.02.18**
+10h00-11h30
+_1.1 00000, or the Philosophy of Non-origins_
+
+read
+
+
+11h45-13h15
+_1.2 Other Questions Concerning Technology_
+
+14h30-16h00
+_1.3_
+
+16h15-17h45
+_1.4_ 
+
+18h00-19h30
+_1.5_ 
+
+
+14.02.18
+10h00
+
+18h00-20h00
+
+15.02.18
+
+16.02.18
+
+10h00
+16h00 - 18h00 / Final workshop discussion
+
+17.02.18
+10h00 - 18h00 / Visit to Maslenitsa Festival, Nikola Lenivets
