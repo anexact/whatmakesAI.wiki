@@ -1,5 +1,5 @@
 # What Makes Intelligence Artificial?  
-Thinking with the Technosphere (from the Zone to the Stack)  
+###Thinking with the Technosphere (from the Zone to the Stack)  
   
 a workshop with Paul Feigelfeld & Etienne Turpin  
 Strekla Institute for Media, Architecture, and Design  
@@ -11,11 +11,11 @@ Moscow, Russia
 TBD
 
 ## Readings  
+Benjamin H. Bratton, _The Stack_ (2016)
+Gilles Deleuze & Felix Guattari, _A Thousand Plateaus_ (1980)
+Eric Horl, _General Ecology_ (2017)
 Thomas Pynchon, _Gravity's Rainbow_ (1973)  
-Benjamin H. Bratton, _The Stack_ (2016)  
-Gilles Deleuze & Felix Guattari, A Thousand Plateaus (1980)
-Eric Horl, General Ecology (2017)  
-
+  
 ## Schedule
 
 **13.02.18**
