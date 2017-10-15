@@ -29,6 +29,10 @@ _1.1  War Without End_
 11h45-13h15  
 _1.2  Other Questions Concerning Technology_  
 
+/ Thomas Pynchon, _Gravity's Rainbow_ (pp. X-Y)  
+/ Kittler  
+/ Martin Heidegger, "The Question Concerning Technology" (1954) 
+
 14h30-16h00  
 _1.3  Technospheres_
 
