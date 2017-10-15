@@ -1,8 +1,7 @@
 # What Makes Intelligence Artificial?  
 ### Thinking with the Technosphere (from the Zone to the Stack)  
   
-a workshop with Paul Feigelfeld & Etienne Turpin  
-Strekla Institute for Media, Architecture, and Design  
+a workshop for the Strekla Institute for Media, Architecture, and Design  
 Moscow, Russia  
 13-16 February 2017
 
