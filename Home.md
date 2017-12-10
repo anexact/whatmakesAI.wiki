@@ -14,6 +14,7 @@ Benjamin H. Bratton, _The Stack_ (2016)
 Gilles Deleuze & Felix Guattari, _A Thousand Plateaus_ (1980)  
 Eric Horl, _General Ecology_ (2017)  
 Thomas Pynchon, _Gravity's Rainbow_ (1973)  
+Milo Raum/IIPM, _General Assembly_ (2017)
 
 ## Schedule
 
