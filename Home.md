@@ -12,9 +12,12 @@ TBD
 ## Readings  
 Benjamin H. Bratton, _The Stack_ (2016)  
 Gilles Deleuze & Felix Guattari, _A Thousand Plateaus_ (1980)  
-Eric Horl, _General Ecology_ (2017)  
+Eric Hörl, _General Ecology_ (2017)  
+Thomas Pynchon, _Togetherness_, Aerospace Safety 16, no. 12 December 1960
+http://www.pynchon.pomona.edu/uncollected/together.html
 Thomas Pynchon, _Gravity's Rainbow_ (1973)  
-Milo Raum/IIPM, _General Assembly_ (2017)
+Milo Rau/IIPM, _General Assembly_ (2017)
+
 
 ## Schedule
 
