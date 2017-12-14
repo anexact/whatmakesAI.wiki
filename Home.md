@@ -7,7 +7,7 @@ Moscow, Russia
 
 ## Description
 
-TBD
+The workshop charts the histories, graph nodes and vertices, layers and currents from the Zone to the Stack and back. Drawing on an arch from Thomas Pynchon's seminal 1973 novel _Gravity's Rainbow_ to Benjamin Bratton's recent _The Stack_, we investigate a variety of topics from media history, artificial intelligence, techno-ecology and philosophy to Deep Learning and Deep State operations; from the world's first intelligence service (the Jesuits) to its last (Erik Prince's Frontier Services Group); from anonymous and autonomous warfare, from the V2 rocket to the Mirai botnet.
 
 ## Readings  
 Benjamin H. Bratton, _The Stack_ (2016)  
