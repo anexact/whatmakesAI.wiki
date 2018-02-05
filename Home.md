@@ -11,13 +11,25 @@ The workshop charts the histories, graph nodes and vertices, layers and currents
 
 ## Readings  
 Benjamin H. Bratton, _The Stack_ (2016)  
+Benjamin H. Bratton, _Outing Artificial Intelligence. Reckoning with Turing Tests_ (2015)
 Gilles Deleuze & Felix Guattari, _A Thousand Plateaus_ (1980)  
+Paul N. Edwards, _A Vast Machine. Computer Models, Climate Data, And the Politics of Global Warming_ (2010)
 Eric Hörl, _General Ecology_ (2017)  
+Elsa B. Kania, _Battlefield Singularity: Artificial Intelligence, Military Revolution, and China’s Future Military Power_ (2017)
+Friedrich Kittler, _The World of the Symbolic. A World of the Machine_ (1997)
+Jacques Lacan, _Cybernetics and Psychoanalysis_ (1955)
 Thomas Pynchon, _Togetherness_, Aerospace Safety 16, no. 12 December 1960
 http://www.pynchon.pomona.edu/uncollected/together.html
 Thomas Pynchon, _Gravity's Rainbow_ (1973)  
 Milo Rau/IIPM, _General Assembly_ (2017)
+Samo Tomsic, _The Capitalist Unconscious. Marx and Lacan_ (2017)
 
+_The Future of AI Act_, US Senate Bill (2017)
+
+
+
+## Films
+Jean-Luc Godard, _Alphaville_ (1965)
 
 ## Schedule
 
