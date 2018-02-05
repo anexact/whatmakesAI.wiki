@@ -14,10 +14,13 @@ Benjamin H. Bratton, _The Stack_ (2016)
 Benjamin H. Bratton, _Outing Artificial Intelligence. Reckoning with Turing Tests_ (2015)
 Gilles Deleuze & Felix Guattari, _A Thousand Plateaus_ (1980)  
 Paul N. Edwards, _A Vast Machine. Computer Models, Climate Data, And the Politics of Global Warming_ (2010)
+Bernard Dionysius Geoghegan, _Agents of History Autonomous agents and crypto-intelligence_ (2008)  
 Eric Hörl, _General Ecology_ (2017)    
 Elsa B. Kania, _Battlefield Singularity: Artificial Intelligence, Military Revolution, and China’s Future Military Power_ (2017)  
 Friedrich Kittler, _The World of the Symbolic. A World of the Machine_ (1997)  
+Morris Kline, _Mathematics. The Loss of Certainty_ (1982)  
 Jacques Lacan, _Cybernetics and Psychoanalysis_ (1955)  
+Jason W. Moore, _The Capitalocene Part I: On the Nature & Origins of Our Ecological Crisis_ (2014)  
 Thomas Pynchon, _Togetherness_, Aerospace Safety 16, no. 12 December 1960  
 http://www.pynchon.pomona.edu/uncollected/together.html  
 Thomas Pynchon, _Gravity's Rainbow_ (1973)    
